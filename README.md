@@ -70,6 +70,12 @@ original STL model.
 
 ## Verification
 
+Run the automated regression suite (the same command used by GitHub Actions):
+
+```bash
+.venv/bin/python -m unittest discover -s tests -p "test_*.py" -v
+```
+
 Place representative STL, 3MF, and BGCode files beside the script for manual
 checks. They are intentionally excluded from Git so the repository stays
 small. Then run:
